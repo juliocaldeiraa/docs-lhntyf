@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://handbook-oaec6j.date-me.pro/sitemap.xml
